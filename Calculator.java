@@ -1,5 +1,3 @@
-package Q5;
-
 public class Calculator {
 
     public int add(int a, int b) {
@@ -30,3 +28,4 @@ public class Calculator {
         System.out.println("Result of (4 + 7)^2 + (8 + 3)^2: " + result2);
     }
 }
+
